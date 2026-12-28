@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cat-paw-bakery
+    runtime: static
+    buildCommand: test -s public/index.html && test -s public/art/counter.webp && test -s public/art/sweets.webp && test -s public/art/dishes.webp && test -s public/art/rewards.webp
+    staticPublishPath: ./public
+
